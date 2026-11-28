@@ -1,4 +1,3 @@
-
 {
   "labs": [
     {
@@ -109,6 +108,17 @@
       "description": "Criação de AMI, Application Load Balancer e Auto Scaling Group para ajustar automaticamente a capacidade de instâncias EC2 conforme a demanda.",
       "repository": "https://github.com/brunogacarvalho/lab-175-utilizando-auto-scaling-aws",
       "page": "https://brunogacarvalho.github.io/lab-175-utilizando-auto-scaling-aws/",
+      "status": "Disponível"
+    },
+    {
+      "id": "lab-176",
+      "number": "Lab 176",
+      "title": "Roteamento de Failover do Amazon Route 53",
+      "service": "Amazon Route 53, Amazon EC2, Amazon SNS, Amazon CloudWatch",
+      "category": "Rede",
+      "description": "Configuração de roteamento de failover DNS, Health Check HTTP e notificações por e-mail via Amazon SNS.",
+      "repository": "https://github.com/brunogacarvalho/lab-176-roteamento-failover-route-53",
+      "page": "https://brunogacarvalho.github.io/lab-176-roteamento-failover-route-53/",
       "status": "Disponível"
     },
     {
