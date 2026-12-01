@@ -122,6 +122,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-178",
+      "number": "Lab 178",
+      "title": "Trabalhando com AWS Lambda",
+      "service": "AWS Lambda, AWS IAM, AWS Systems Manager, Amazon SNS, Amazon EventBridge",
+      "category": "Computação",
+      "description": "Deploy de solução serverless com AWS Lambda, Lambda Layers, Parameter Store, EventBridge e Amazon SNS para envio diário de relatórios de vendas.",
+      "repository": "https://github.com/brunogacarvalho/lab-178-trabalhando-com-aws-lambda",
+      "page": "https://brunogacarvalho.github.io/lab-178-trabalhando-com-aws-lambda/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-267",
       "number": "Lab 267",
       "title": "Criar VPC e lançar servidor web",
