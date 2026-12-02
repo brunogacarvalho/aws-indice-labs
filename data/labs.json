@@ -122,6 +122,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-177",
+      "number": "Lab 177",
+      "title": "Exercício do AWS Lambda (Desafio)",
+      "service": "AWS Lambda, Amazon S3, Amazon SNS, AWS IAM, Amazon CloudWatch",
+      "category": "Computação",
+      "description": "Automação serverless em Python acionada por upload no Amazon S3 para contagem de palavras e envio de resultado por e-mail via Amazon SNS.",
+      "repository": "https://github.com/brunogacarvalho/lab-177-exercicio-aws-lambda-desafio",
+      "page": "https://brunogacarvalho.github.io/lab-177-exercicio-aws-lambda-desafio/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-178",
       "number": "Lab 178",
       "title": "Trabalhando com AWS Lambda",
