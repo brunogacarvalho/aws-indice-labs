@@ -144,6 +144,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-179",
+      "number": "Lab 179",
+      "title": "Migrando para o Amazon RDS",
+      "service": "Amazon RDS, Amazon EC2, Amazon VPC, AWS Systems Manager, Amazon CloudWatch",
+      "category": "Banco de dados",
+      "description": "Migração de banco MariaDB local em EC2 para instância gerenciada Amazon RDS via AWS CLI, com reconfiguração no Parameter Store e monitoramento no CloudWatch.",
+      "repository": "https://github.com/brunogacarvalho/lab-179-migrando-para-amazon-rds",
+      "page": "https://brunogacarvalho.github.io/lab-179-migrando-para-amazon-rds/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-267",
       "number": "Lab 267",
       "title": "Criar VPC e lançar servidor web",

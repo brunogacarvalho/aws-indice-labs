@@ -11,7 +11,7 @@
 | Lab 168 | Instalar e Configurar AWS CLI | AWS CLI | [GitHub](https://github.com/brunogacarvalho/lab-168-instalar-configurar-aws-cli) | [Abrir página](https://brunogacarvalho.github.io/lab-168-instalar-configurar-aws-cli/) |
 | Lab 169 | AWS Systems Manager | Systems Manager | [GitHub](https://github.com/brunogacarvalho/lab-169-using-aws-systems-manager) | [Abrir página](https://brunogacarvalho.github.io/lab-169-using-aws-systems-manager/) |
 | Lab 170 | Website no Amazon S3 | S3 | [GitHub](https://github.com/brunogacarvalho/lab-170-criando-website-amazon-s3) | [Abrir página](https://brunogacarvalho.github.io/lab-170-criando-website-amazon-s3/) |
-| Lab 171 | Criação de instâncias EC2 | EC2 | [GitHub](https://github.com/brunogacarvalho/lab-171-criacao-instancias-ec2) | [Abrir página](https://brunogacarvalho.github.io/lab-171-criacao-instancias-ec2/) |
+| Lab 171 | Criação de instâncias EC2 | EC2 | [GitHub](https://github.com/brunogacarvalho/lab-171-criacao-instancias-ec2) | [Abrir página](https://brunogacarvalho.github.io/aws-indice-labs/) |
 | Lab 172 | Amazon EC2 Instances (Challenge) | EC2, VPC | [GitHub](https://github.com/brunogacarvalho/lab-172-amazon-ec2-instances-challenge) | [Abrir página](https://brunogacarvalho.github.io/lab-172-amazon-ec2-instances-challenge/) |
 | Lab 173 | Solução de problemas na criação de instâncias EC2 | EC2 | [GitHub](https://github.com/brunogacarvalho/lab-173-troubleshooting-ec2) | [Abrir página](https://brunogacarvalho.github.io/lab-173-troubleshooting-ec2/) |
 | Lab 174 | Balanceamento de carga e escalabilidade | EC2, Auto Scaling, CloudWatch, Elastic Load Balancing | [GitHub](https://github.com/brunogacarvalho/lab-174-escalando-balanceando-carga) | [Abrir página](https://brunogacarvalho.github.io/lab-174-escalando-balanceando-carga/) |
@@ -19,6 +19,7 @@
 | Lab 176 | Roteamento de Failover do Amazon Route 53 | Route 53, EC2, SNS, CloudWatch | [GitHub](https://github.com/brunogacarvalho/lab-176-roteamento-failover-route-53) | [Abrir página](https://brunogacarvalho.github.io/lab-176-roteamento-failover-route-53/) |
 | Lab 177 | Exercício do AWS Lambda (Desafio) | Lambda, S3, SNS, IAM, CloudWatch | [GitHub](https://github.com/brunogacarvalho/lab-177-exercicio-aws-lambda-desafio) | [Abrir página](https://brunogacarvalho.github.io/lab-177-exercicio-aws-lambda-desafio/) |
 | Lab 178 | Trabalhando com AWS Lambda | Lambda, IAM, Systems Manager, SNS, EventBridge | [GitHub](https://github.com/brunogacarvalho/lab-178-trabalhando-com-aws-lambda) | [Abrir página](https://brunogacarvalho.github.io/lab-178-trabalhando-com-aws-lambda/) |
+| Lab 179 | Migrando para o Amazon RDS | RDS, EC2, VPC, Systems Manager, CloudWatch | [GitHub](https://github.com/brunogacarvalho/lab-179-migrando-para-amazon-rds) | [Abrir página](https://brunogacarvalho.github.io/lab-179-migrando-para-amazon-rds/) |
 | Lab 267 | Criar VPC e lançar servidor web | VPC | [GitHub](https://github.com/brunogacarvalho/lab-267-vpc-web-server) | [Abrir página](https://brunogacarvalho.github.io/lab-267-vpc-web-server/) |
 | Lab 279 | Introdução ao AWS IAM | IAM | [GitHub](https://github.com/brunogacarvalho/lab-279-introducao-iam) | [Abrir página](https://brunogacarvalho.github.io/lab-279-introducao-iam/) |
 
