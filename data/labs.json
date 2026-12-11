@@ -166,6 +166,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-181",
+      "number": "Lab 181",
+      "title": "Troubleshooting a VPC (VPC Flow Logs)",
+      "service": "Amazon VPC, VPC Flow Logs, Amazon S3, Amazon EC2, AWS CLI",
+      "category": "Rede",
+      "description": "Diagnóstico e resolução de falhas de conectividade em Amazon VPC (Route Tables e Network ACLs) via AWS CLI, com ativação e análise de VPC Flow Logs no Amazon S3.",
+      "repository": "https://github.com/brunogacarvalho/lab-181-troubleshooting-vpc-flow-logs",
+      "page": "https://brunogacarvalho.github.io/lab-181-troubleshooting-vpc-flow-logs/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-267",
       "number": "Lab 267",
       "title": "Criar VPC e lançar servidor web",

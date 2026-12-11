@@ -21,6 +21,7 @@
 | Lab 178 | Trabalhando com AWS Lambda | Lambda, IAM, Systems Manager, SNS, EventBridge | [GitHub](https://github.com/brunogacarvalho/lab-178-trabalhando-com-aws-lambda) | [Abrir página](https://brunogacarvalho.github.io/lab-178-trabalhando-com-aws-lambda/) |
 | Lab 179 | Migrando para o Amazon RDS | RDS, EC2, VPC, Systems Manager, CloudWatch | [GitHub](https://github.com/brunogacarvalho/lab-179-migrando-para-amazon-rds) | [Abrir página](https://brunogacarvalho.github.io/lab-179-migrando-para-amazon-rds/) |
 | Lab 180 | Configurando uma VPC na AWS | VPC, EC2, Internet Gateway, NAT Gateway | [GitHub](https://github.com/brunogacarvalho/lab-180-configurando-uma-vpc-na-aws) | [Abrir página](https://brunogacarvalho.github.io/lab-180-configurando-uma-vpc-na-aws/) |
+| Lab 181 | Troubleshooting a VPC (VPC Flow Logs) | VPC, VPC Flow Logs, S3, EC2, AWS CLI | [GitHub](https://github.com/brunogacarvalho/lab-181-troubleshooting-vpc-flow-logs) | [Abrir página](https://brunogacarvalho.github.io/lab-181-troubleshooting-vpc-flow-logs/) |
 | Lab 267 | Criar VPC e lançar servidor web | VPC | [GitHub](https://github.com/brunogacarvalho/lab-267-vpc-web-server) | [Abrir página](https://brunogacarvalho.github.io/lab-267-vpc-web-server/) |
 | Lab 279 | Introdução ao AWS IAM | IAM | [GitHub](https://github.com/brunogacarvalho/lab-279-introducao-iam) | [Abrir página](https://brunogacarvalho.github.io/lab-279-introducao-iam/) |
 
