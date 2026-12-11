@@ -155,6 +155,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-180",
+      "number": "Lab 180",
+      "title": "Configurando uma VPC na AWS",
+      "service": "Amazon VPC, Amazon EC2, Internet Gateway, NAT Gateway",
+      "category": "Rede",
+      "description": "Criação e configuração de rede virtual personalizada (Amazon VPC) com subnets pública e privada, Internet Gateway, NAT Gateway, tabelas de rotas e acesso seguro via Bastion Server.",
+      "repository": "https://github.com/brunogacarvalho/lab-180-configurando-uma-vpc-na-aws",
+      "page": "https://brunogacarvalho.github.io/lab-180-configurando-uma-vpc-na-aws/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-267",
       "number": "Lab 267",
       "title": "Criar VPC e lançar servidor web",
