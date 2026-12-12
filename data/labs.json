@@ -177,6 +177,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-182",
+      "number": "Lab 182",
+      "title": "Trabalhando com o Amazon EBS",
+      "service": "Amazon EBS, Amazon EC2",
+      "category": "Armazenamento",
+      "description": "Criação, formatação e montagem persistente de volumes Amazon EBS em instâncias EC2 Linux, realização de backups incrementais com snapshots e restauração de dados.",
+      "repository": "https://github.com/brunogacarvalho/lab-182-trabalhando-com-amazon-ebs",
+      "page": "https://brunogacarvalho.github.io/lab-182-trabalhando-com-amazon-ebs/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-267",
       "number": "Lab 267",
       "title": "Criar VPC e lançar servidor web",
