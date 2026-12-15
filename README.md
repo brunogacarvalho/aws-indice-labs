@@ -23,6 +23,7 @@
 | Lab 180 | Configurando uma VPC na AWS | VPC, EC2, Internet Gateway, NAT Gateway | [GitHub](https://github.com/brunogacarvalho/lab-180-configurando-uma-vpc-na-aws) | [Abrir página](https://brunogacarvalho.github.io/lab-180-configurando-uma-vpc-na-aws/) |
 | Lab 181 | Troubleshooting a VPC (VPC Flow Logs) | VPC, VPC Flow Logs, S3, EC2, AWS CLI | [GitHub](https://github.com/brunogacarvalho/lab-181-troubleshooting-vpc-flow-logs) | [Abrir página](https://brunogacarvalho.github.io/lab-181-troubleshooting-vpc-flow-logs/) |
 | Lab 182 | Trabalhando com o Amazon EBS | EBS, EC2 | [GitHub](https://github.com/brunogacarvalho/lab-182-trabalhando-com-amazon-ebs) | [Abrir página](https://brunogacarvalho.github.io/lab-182-trabalhando-com-amazon-ebs/) |
+| Lab 183 | Gerenciando Armazenamento | EBS, S3, IAM, AWS CLI | [GitHub](https://github.com/brunogacarvalho/lab-183-gerenciando-armazenamento) | [Abrir página](https://brunogacarvalho.github.io/lab-183-gerenciando-armazenamento/) |
 | Lab 267 | Criar VPC e lançar servidor web | VPC | [GitHub](https://github.com/brunogacarvalho/lab-267-vpc-web-server) | [Abrir página](https://brunogacarvalho.github.io/lab-267-vpc-web-server/) |
 | Lab 279 | Introdução ao AWS IAM | IAM | [GitHub](https://github.com/brunogacarvalho/lab-279-introducao-iam) | [Abrir página](https://brunogacarvalho.github.io/lab-279-introducao-iam/) |
 

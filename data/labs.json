@@ -188,6 +188,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-183",
+      "number": "Lab 183",
+      "title": "Gerenciando Armazenamento",
+      "service": "Amazon EBS, Amazon S3, AWS IAM, AWS CLI",
+      "category": "Armazenamento",
+      "description": "Automação de snapshots do Amazon EBS via AWS CLI, cron e Python (política de retenção), além de sincronização e recuperação de arquivos excluídos com Amazon S3 Versioning.",
+      "repository": "https://github.com/brunogacarvalho/lab-183-gerenciando-armazenamento",
+      "page": "https://brunogacarvalho.github.io/lab-183-gerenciando-armazenamento/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-267",
       "number": "Lab 267",
       "title": "Criar VPC e lançar servidor web",
