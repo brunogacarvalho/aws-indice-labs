@@ -199,6 +199,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-184",
+      "number": "Lab 184",
+      "title": "Desafio de Amazon S3",
+      "service": "Amazon S3, AWS CLI, Amazon EC2",
+      "category": "Armazenamento",
+      "description": "Criação de bucket Amazon S3 via AWS CLI, upload e listagem de objetos, diagnóstico de bloqueio padrão (AccessDenied) e liberação segura de acesso no navegador via URL pré-assinada.",
+      "repository": "https://github.com/brunogacarvalho/lab-184-desafio-amazon-s3",
+      "page": "https://brunogacarvalho.github.io/lab-184-desafio-amazon-s3/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-267",
       "number": "Lab 267",
       "title": "Criar VPC e lançar servidor web",
