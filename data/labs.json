@@ -210,6 +210,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-185",
+      "number": "Lab 185",
+      "title": "Trabalhar com o Amazon S3",
+      "service": "Amazon S3, AWS IAM, Amazon SNS, AWS CLI, Amazon EC2",
+      "category": "Armazenamento",
+      "description": "Compartilhamento seguro de imagens no Amazon S3 com controle de permissões via AWS IAM (princípio do menor privilégio) e notificações automáticas por e-mail via Amazon SNS Event Notifications.",
+      "repository": "https://github.com/brunogacarvalho/lab-185-trabalhar-com-amazon-s3",
+      "page": "https://brunogacarvalho.github.io/lab-185-trabalhar-com-amazon-s3/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-267",
       "number": "Lab 267",
       "title": "Criar VPC e lançar servidor web",

@@ -25,6 +25,7 @@
 | Lab 182 | Trabalhando com o Amazon EBS | EBS, EC2 | [GitHub](https://github.com/brunogacarvalho/lab-182-trabalhando-com-amazon-ebs) | [Abrir página](https://brunogacarvalho.github.io/lab-182-trabalhando-com-amazon-ebs/) |
 | Lab 183 | Gerenciando Armazenamento | EBS, S3, IAM, AWS CLI | [GitHub](https://github.com/brunogacarvalho/lab-183-gerenciando-armazenamento) | [Abrir página](https://brunogacarvalho.github.io/lab-183-gerenciando-armazenamento/) |
 | Lab 184 | Desafio de Amazon S3 | S3, AWS CLI, EC2 | [GitHub](https://github.com/brunogacarvalho/lab-184-desafio-amazon-s3) | [Abrir página](https://brunogacarvalho.github.io/lab-184-desafio-amazon-s3/) |
+| Lab 185 | Trabalhar com o Amazon S3 | S3, IAM, SNS, AWS CLI, EC2 | [GitHub](https://github.com/brunogacarvalho/lab-185-trabalhar-com-amazon-s3) | [Abrir página](https://brunogacarvalho.github.io/lab-185-trabalhar-com-amazon-s3/) |
 | Lab 267 | Criar VPC e lançar servidor web | VPC | [GitHub](https://github.com/brunogacarvalho/lab-267-vpc-web-server) | [Abrir página](https://brunogacarvalho.github.io/lab-267-vpc-web-server/) |
 | Lab 279 | Introdução ao AWS IAM | IAM | [GitHub](https://github.com/brunogacarvalho/lab-279-introducao-iam) | [Abrir página](https://brunogacarvalho.github.io/lab-279-introducao-iam/) |
 
