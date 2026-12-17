@@ -221,6 +221,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-186",
+      "number": "Lab 186",
+      "title": "Monitorando a Infraestrutura",
+      "service": "Amazon CloudWatch, AWS Systems Manager, Amazon EventBridge, AWS Config, Amazon SNS",
+      "category": "Monitoramento",
+      "description": "Monitoramento completo na AWS com CloudWatch Agent (via Systems Manager), filtros de log e alarmes para erros 404, regras em tempo real no EventBridge com SNS e auditoria de conformidade no AWS Config.",
+      "repository": "https://github.com/brunogacarvalho/lab-186-monitorando-a-infraestrutura",
+      "page": "https://brunogacarvalho.github.io/lab-186-monitorando-a-infraestrutura/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-267",
       "number": "Lab 267",
       "title": "Criar VPC e lançar servidor web",
