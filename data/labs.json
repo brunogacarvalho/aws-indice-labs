@@ -243,6 +243,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-188",
+      "number": "Lab 188",
+      "title": "Gerenciar Recursos com Marcação",
+      "service": "Amazon EC2, AWS CLI, AWS SDK para PHP, Amazon VPC",
+      "category": "Gerenciamento",
+      "description": "Gerenciamento e automação de instâncias Amazon EC2 por meio de tags utilizando AWS CLI (filtros e consultas JMESPath), atualização em lote via Bash e scripts em AWS SDK para PHP (stop/start e política tag-or-terminate).",
+      "repository": "https://github.com/brunogacarvalho/lab-188-gerenciar-recursos-com-marcacao",
+      "page": "https://brunogacarvalho.github.io/lab-188-gerenciar-recursos-com-marcacao/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-267",
       "number": "Lab 267",
       "title": "Criar VPC e lançar servidor web",
