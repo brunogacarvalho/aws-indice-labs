@@ -232,6 +232,17 @@
       "status": "Disponível"
     },
     {
+      "id": "lab-187",
+      "number": "Lab 187",
+      "title": "Trabalhando com o AWS CloudTrail",
+      "service": "AWS CloudTrail, Amazon Athena, Amazon S3, Amazon EC2, AWS IAM",
+      "category": "Segurança",
+      "description": "Auditoria e investigação de segurança na AWS utilizando AWS CloudTrail, Amazon S3, AWS CLI e Amazon Athena para identificar invasão em instância EC2, remover usuário malicioso no Linux/IAM e endurecer o acesso SSH e Security Group.",
+      "repository": "https://github.com/brunogacarvalho/lab-187-trabalhando-com-aws-cloudtrail",
+      "page": "https://brunogacarvalho.github.io/lab-187-trabalhando-com-aws-cloudtrail/",
+      "status": "Disponível"
+    },
+    {
       "id": "lab-267",
       "number": "Lab 267",
       "title": "Criar VPC e lançar servidor web",
